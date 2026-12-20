@@ -1,5 +1,6 @@
 #include "boat.h"
 #include "background.h"
+#include "loading.h"
 #include <ncurses.h>
 
 int main(void) {
@@ -13,6 +14,8 @@ int main(void) {
     int x = 10;
     int background_timer = 0;
     int ch;
+
+    loading_screen();
 
     while ((ch = getch()) != 'q') {
         switch (ch) {
